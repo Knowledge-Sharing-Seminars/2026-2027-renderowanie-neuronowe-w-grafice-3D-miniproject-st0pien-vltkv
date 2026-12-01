@@ -7,10 +7,11 @@ W tej części labów pokażemy wam jak tworzyć szkielety i wykonywać prosty r
 - `hand_template.blend`: Przygotowany plik blendera jako punkt startowy do zadania.
 - `hand.gif`: Finalna animacja, cel zadania.
 - `tutorial.mp4`: Krótki tutorial omawiający zadanie i pokazujący narzędzia potrzebne do wykonania zadania.
+- `summary.png`: Krótkie podsumowanie sekcji.
 
 ## Zadanie 2 - Treść
 
-1. Uruchom plik `hand_template.blend` w Blenderze.
+1. Uruchom plik `hand_template.blend` w Blenderze [7].
 2. Zobacz docelowy efekt w pliku `hand.gif`.
 3. Utwórz relatywnie dokładny szkielet ręki.
 4. Wykonaj skinning (najlepiej przez "Automatic Weights")

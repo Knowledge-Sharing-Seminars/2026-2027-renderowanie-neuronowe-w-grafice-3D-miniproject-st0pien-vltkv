@@ -1,10 +1,11 @@
 # Demo SMPL w przeglądarce [ZADANIE NA ZAJĘCIACH]
 
-W tej części labów poznacie model SMPL, który z kilkunastu liczb tworzy pełną siatkę 3D ludzkiego ciała. W tym celu przeklikacie się przez interaktywne demo w przeglądarce.
+W tej części labów poznacie model SMPL [1][2][3], który z kilkunastu liczb tworzy pełną siatkę 3D ludzkiego ciała. W tym celu przeklikacie się przez interaktywne demo w przeglądarce.
 
 ## Zawartość sekcji
 
-- `vh-toolbox/`: kod demo w przeglądarce. Powstało na podstawie [vh-toolbox](https://github.com/gerardponsmoll/vh-toolbox) Gerarda Pons-Molla (Uniwersytet w Tybindze, licencja MIT) i zostało przez nas zmodyfikowane.
+- `vh-toolbox/`: kod demo w przeglądarce. Powstało na podstawie [vh-toolbox](https://github.com/gerardponsmoll/vh-toolbox) Gerarda Pons-Molla (Uniwersytet w Tybindze, licencja MIT) i zostało przez nas zmodyfikowane [4].
+- `summary.png`: Krótkie podsumowanie sekcji.
 
 ## Przed zajęciami
 

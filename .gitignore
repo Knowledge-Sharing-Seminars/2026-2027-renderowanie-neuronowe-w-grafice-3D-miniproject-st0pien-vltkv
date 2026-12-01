@@ -1,5 +1,6 @@
 # Modele i dane objęte licencjami (SMPL):
 05-SMPL-Demo/**/models/
+05-SMPL-Demo/**/motions/
 SMPL_python_*/
 SMPL_python_*.zip
 *.pkl

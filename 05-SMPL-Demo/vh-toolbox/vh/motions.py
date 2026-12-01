@@ -171,4 +171,4 @@ def wave(n_frames: int = 72) -> tuple[np.ndarray, np.ndarray]:
     return poses, np.zeros(n_frames)
 
 
-MOTIONS = {"Chód": walk, "Bieg": run, "Skok": jump, "Przysiad": squat, "Machanie ręką": wave}
+MOTIONS = {"Walk": walk, "Run": run, "Jump": jump, "Squat": squat, "Wave": wave}

@@ -9,7 +9,7 @@ W tej części labów poznacie model SMPL [1][2][3], który z kilkunastu liczb t
 
 ## Przed zajęciami
 
-Zainstalujcie demo i pobierzcie model SMPL według [README](../README.md) (**Konfiguracja Środowiska → Laby**).
+Zainstalujcie demo i pobierzcie model SMPL według [README](../README.md) (**Konfiguracja Środowiska → Rejestracje i pobieranie** oraz **Python i demo w przeglądarce**).
 
 ```bash
 cd 05-SMPL-Demo/vh-toolbox
@@ -18,6 +18,8 @@ source .venv/bin/activate
 python scripts/prepare_smpl.py ścieżka/do/SMPL_python_v.1.1.0   # potrzebne tylko za pierwszym razem
 python demos/01_smpl_viewer.py
 ```
+
+Opcjonalnie możecie dodać do listy **Motion** nagrania mocap z AMASS (pobranie jest opisane w README). Uruchomcie raz `python scripts/prepare_motions.py ścieżka/do/ACCAD/ACCAD` przed startem demo. Nagrania pojawią się z dopiskiem "(ACCAD)".
 
 ## Zadanie 3 - Treść
 
@@ -29,7 +31,7 @@ Przeklikajcie się przez demo i odpowiedzcie na pytania.
 *Pytania:* Które dwa suwaki zmieniają ciało najmocniej? 
 
 **B. Animacje**
-1.. Odtwórzcie ruchy z panelu **Animation** (chód, bieg, skok, przysiad, machanie ręką) na obu sylwetkach, także zmieniając kształt w trakcie. Spróbujcie modelu żeńskiego i męskiego.
+1.. Odtwórzcie ruchy z panelu **Animation** (Walk, Run, Jump, Squat, Wave) na obu sylwetkach, także zmieniając kształt w trakcie. Spróbujcie modelu żeńskiego i męskiego.
 
 *Pytania:* Co zmienia się w tym samym ruchu na różnych sylwetkach? Czy ciało przenika samo siebie i dlaczego model tego nie pilnuje?
 

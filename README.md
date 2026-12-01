@@ -43,19 +43,30 @@ Znajdziecie je w odpowiednich podfolderach, w każdym z nich znajdziecie plik `O
 
 ## Konfiguracja Środowiska
 
-### Laby
+### 1. Blender
 
-W trakcie labów wystarczy wam zainstalowany Blender najlepiej w wersji **5.2** lub **5.3**, ale minimum **5.0**.
+Na labach i w zadaniach domowych wystarczy zainstalowany Blender [7], najlepiej w wersji **5.2** lub **5.3**, ale minimum **5.0**.
 
-Polecamy zabrać ze sobą myszkę ;).
+Polecamy zabrać na laby myszkę ;).
 
-Do sekcji **05-SMPL-Demo** (demo w przeglądarce) potrzebujecie dodatkowo **Pythona 3.10 lub nowszego** (najlepiej z narzędziem [uv](https://docs.astral.sh/uv/)) [8] oraz **pobranego modelu SMPL** [2].
+### 2. Rejestracje i pobieranie
 
-**1. Rejestracja i pobranie modelu**
+**Model SMPL** [2] (laby, sekcja **05-SMPL-Demo**)
 - Zarejestruj się na https://smpl.is.tue.mpg.de, zaakceptuj licencję i potwierdź e-mail.
 - Po zalogowaniu wejdź w **Downloads** i w sekcji *SMPL for Python Users* pobierz **version 1.1.0 (female/male/neutral, 300 shape PCs)**, czyli `SMPL_python_v.1.1.0.zip`.
 
-**2. Instalacja demo**
+**Dodatek SMPL-X do Blendera** [3][12] (zadanie domowe, sekcja **06-SMPL-Homework**)
+- Zarejestruj się na https://smpl-x.is.tue.mpg.de (osobna rejestracja, dalej jak wyżej).
+- Po zalogowaniu wejdź w **Downloads** i pobierz **SMPL-X for Blender** (`smplx_blender_addon-*.zip`). **Nie rozpakowuj pliku**, Blender instaluje dodatek bezpośrednio z ZIP-a, a model SMPL-X jest w jego środku.
+- Instalacja w Blenderze jest opisana w `06-SMPL-Homework/Overview.md`, w sekcji **Instalacja dodatku**.
+
+**Animacje AMASS** [13] (zadanie domowe, opcjonalnie także demo w przeglądarce)
+- Zarejestruj się na https://amass.is.tue.mpg.de (jak wyżej) i wejdź w **Downloads**.
+- Z zestawu **SMPL-X G** pobierz jeden podzbiór, **ACCAD** (plik `ACCAD.tar.bz2`), i rozpakuj go.
+
+### 3. Python i demo w przeglądarce (sekcja 05-SMPL-Demo)
+
+Potrzebujecie **Pythona 3.10 lub nowszego** (najlepiej z narzędziem [uv](https://docs.astral.sh/uv/)) [8].
 
 ```bash
 cd 05-SMPL-Demo/vh-toolbox
@@ -67,18 +78,10 @@ uv pip install -e .
 
 Bez `uv`: `python3 -m venv .venv`, aktywacja jak wyżej, potem `pip install -e .`.
 
-### Zadania domowe
-
-W jednym z zadań, będzie potrzebować dodatkowo tego pluginu do Blendera:
-
-[https://gitlab.tuebingen.mpg.de/jtesch/smplx_blender_addon](https://gitlab.tuebingen.mpg.de/jtesch/smplx_blender_addon) [3].
-
-Dokładne instrukcję instalacji i konfiguracji będą w treści zadania.
-
 ## Quickstart
 
 - W sekcji **03-Skeleton-Animations** zapoznaj się z treścią zadania w Overview.md, a następnie na podstawie tutorialu wykonaj je.
-- W sekcji **06-SMPL-Homework** [TODO]
+- W sekcji **06-SMPL-Homework** pobierz dodatek według sekcji **Rejestracje i pobieranie** powyżej, zainstaluj go w Blenderze według Overview.md i porównaj pozę z pose correctives i bez nich na dwóch sylwetkach.
 
 ## Zadania
 
@@ -98,6 +101,9 @@ Super omówienie tych zasad z przykładami znajdziecie tu:
 > [https://youtu.be/uDqjIdI4bF4](https://youtu.be/uDqjIdI4bF4)
 
 Generalnie te zasady były raczej tworzone z myślą o 2D i od bardziej artystycznej strony, ale warto sobie z nich zdawać sprawę.
+
+Film autorów SMPL, który dobrze obrazuje, jak działa model (fragmenty z niego wykorzystaliśmy też w prezentacji):
+[https://www.youtube.com/watch?v=kuBlUyHeV5U](https://www.youtube.com/watch?v=kuBlUyHeV5U) [14]
 
 ## Źródła:
 [1] M. Loper, N. Mahmood, J. Romero, G. Pons-Moll, and M. J. Black, "SMPL: A skinned multi-person linear model," *ACM Trans. Graph.*, vol. 34, no. 6, pp. 248:1–248:16, Oct. 2015, doi: 10.1145/2816795.2818013.
@@ -123,3 +129,8 @@ Generalnie te zasady były raczej tworzone z myślą o 2D i od bardziej artystyc
 [11] AlanBeckerTutorials, "12 Principles of Animation (Official Full Series)," YouTube, 2026. [Online]. Available: https://youtu.be/uDqjIdI4bF4. [Accessed: Dec. 1, 2026].
 
 
+[12] G. Pavlakos, V. Choutas, N. Ghorbani, T. Bolkart, A. A. A. Osman, D. Tzionas, and M. J. Black, "Expressive body capture: 3D hands, face, and body from a single image," in *Proc. IEEE/CVF Conf. Computer Vision and Pattern Recognition (CVPR)*, 2019. [Online]. Available: https://smpl-x.is.tue.mpg.de. [Accessed: Dec. 1, 2026].
+
+[13] N. Mahmood, N. Ghorbani, N. F. Troje, G. Pons-Moll, and M. J. Black, "AMASS: Archive of motion capture as surface shapes," in *Proc. IEEE/CVF Int. Conf. Computer Vision (ICCV)*, 2019. [Online]. Available: https://amass.is.tue.mpg.de. [Accessed: Dec. 1, 2026].
+
+[14] M. J. Black, "SMPL: A skinned multi-person linear model (SIGGRAPH Asia 2015)," YouTube, 2015. [Online]. Available: https://www.youtube.com/watch?v=kuBlUyHeV5U. [Accessed: Dec. 1, 2026].

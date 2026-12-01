@@ -26,14 +26,20 @@ from vh.geometry import ray_mesh_intersection
 from vh.viewer import configure
 
 MODEL_DIR = Path(__file__).resolve().parent.parent / "models"
+MOTION_DIR = Path(__file__).resolve().parent.parent / "motions"
 
 ANIM_FPS = FPS  # animation frames per second
 
 
 def load_motions() -> dict:
     """Motions to play: {name: (poses [T, 24, 3], foot height [T])}.
-    Simple motions defined in vh/motions.py (no recordings)."""
-    return {name: make() for name, make in CODE_MOTIONS.items()}
+    Without a suffix: simple motions defined in vh/motions.py, they always work.
+    "(ACCAD)": mocap recordings from the motions/ folder (scripts/prepare_motions.py), if they were prepared."""
+    clips = {name: make() for name, make in CODE_MOTIONS.items()}
+    for path in sorted(MOTION_DIR.glob("*.npz")):
+        data = np.load(path, allow_pickle=True)
+        clips[f"{data['name']} (ACCAD)"] = (data["poses"], data["lift"])
+    return clips
 
 
 STAGES = [
@@ -117,8 +123,8 @@ def main() -> None:
             "Joint",
             joint_names,
             initial_value=joint_names[0],
-            hint="Staw używany w kolorowaniu 'Skinning weights: selected joint' i zaznaczany na szkielecie. "
-            "Można go też wybrać, klikając ciało.",
+            hint="Joint used by the 'Skinning weights: selected joint' colouring and highlighted on the skeleton. "
+            "You can also select it by clicking the body.",
         )
 
     with server.gui.add_folder("Shape (beta)"):
@@ -130,9 +136,9 @@ def main() -> None:
         gui_shape_random = server.gui.add_button("Random shape")
 
     with server.gui.add_folder("Animation"):
-        gui_motion = server.gui.add_dropdown("Ruch", list(motions), initial_value=list(motions)[0])
-        gui_speed = server.gui.add_slider("Prędkość", min=0.1, max=2.0, step=0.1, initial_value=1.0)
-        gui_play = server.gui.add_button("Play", icon="player-play", hint="Play uruchamia ruch. Stop zatrzymuje go i przywraca T-pozę.")
+        gui_motion = server.gui.add_dropdown("Motion", list(motions), initial_value=list(motions)[0])
+        gui_speed = server.gui.add_slider("Speed", min=0.1, max=2.0, step=0.1, initial_value=1.0)
+        gui_play = server.gui.add_button("Play", icon="player-play", hint="Play starts the motion. Stop ends it and returns to the T-pose.")
 
     # ------------------------------------------------------------- drawing
     playing = False  # whether the animation is on (toggled by the single Play / Stop button)

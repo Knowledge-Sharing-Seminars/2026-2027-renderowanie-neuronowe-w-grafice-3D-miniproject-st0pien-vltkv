@@ -1,0 +1,43 @@
+# Demo SMPL w przeglądarce [ZADANIE NA ZAJĘCIACH]
+
+W tej części labów poznacie model SMPL, który z kilkunastu liczb tworzy pełną siatkę 3D ludzkiego ciała. W tym celu przeklikacie się przez interaktywne demo w przeglądarce.
+
+## Zawartość sekcji
+
+- `vh-toolbox/`: kod demo w przeglądarce. Powstało na podstawie [vh-toolbox](https://github.com/gerardponsmoll/vh-toolbox) Gerarda Pons-Molla (Uniwersytet w Tybindze, licencja MIT) i zostało przez nas zmodyfikowane.
+
+## Przed zajęciami
+
+Zainstalujcie demo i pobierzcie model SMPL według [README](../README.md) (**Konfiguracja Środowiska → Laby**).
+
+```bash
+cd 05-SMPL-Demo/vh-toolbox
+source .venv/bin/activate
+
+python scripts/prepare_smpl.py ścieżka/do/SMPL_python_v.1.1.0   # potrzebne tylko za pierwszym razem
+python demos/01_smpl_viewer.py
+```
+
+## Zadanie 3 - Treść
+
+Przeklikajcie się przez demo i odpowiedzcie na pytania.
+
+**A. Zmiany sylwetki**
+1. Suwakami `beta` zróbcie **dużą osobę** (bardzo wysoka i masywna), a po "Reset shape" **drobną osobę** (niska i bardzo szczupła). Sprawdźcie też, co zmieniają dalsze suwaki.
+
+*Pytania:* Które dwa suwaki zmieniają ciało najmocniej? 
+
+**B. Animacje**
+1.. Odtwórzcie ruchy z panelu **Animation** (chód, bieg, skok, przysiad, machanie ręką) na obu sylwetkach, także zmieniając kształt w trakcie. Spróbujcie modelu żeńskiego i męskiego.
+
+*Pytania:* Co zmienia się w tym samym ruchu na różnych sylwetkach? Czy ciało przenika samo siebie i dlaczego model tego nie pilnuje?
+
+**C. Etapy obliczeń**
+1. W trakcie animacji przełączajcie **Show** od 1 do 4.
+
+*Pytanie:* Za co odpowiada każdy z czterech etapów? Na którym postać zaczyna się ruszać i dlaczego etapy 1 do 3 zostają w T-pozie?
+
+**D. Pose blendshapes i blend skinning**
+1. Zatrzymajcie animację w przysiadzie i przełączajcie "Pose blendshapes" oraz "Blend skinning". Użyjcie kolorowania "Pose blendshape offset" i "Skinning weights: selected joint" (staw wybierzecie listą **Joint** lub klikając ciało).
+
+*Pytanie:* Co się dzieje po wyłączeniu pose blendshapes, a co po wyłączeniu blend skinningu? Które wierzchołki zależą od kilku stawów naraz?

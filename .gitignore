@@ -1,0 +1,13 @@
+# Modele i dane objęte licencjami (SMPL):
+05-SMPL-Demo/**/models/
+SMPL_python_*/
+SMPL_python_*.zip
+*.pkl
+*.npz
+
+# Środowiska i pliki pomocnicze Pythona
+.venv/
+.venv-*/
+__pycache__/
+*.egg-info/
+.DS_Store

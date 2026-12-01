@@ -49,6 +49,24 @@ W trakcie labów wystarczy wam zainstalowany Blender najlepiej w wersji **5.2** 
 
 Polecamy zabrać ze sobą myszkę ;).
 
+Do sekcji **05-SMPL-Demo** (demo w przeglądarce) potrzebujecie dodatkowo **Pythona 3.10 lub nowszego** (najlepiej z narzędziem [uv](https://docs.astral.sh/uv/)) oraz **pobranego modelu SMPL**.
+
+**1. Rejestracja i pobranie modelu**
+- Zarejestruj się na https://smpl.is.tue.mpg.de, zaakceptuj licencję i potwierdź e-mail.
+- Po zalogowaniu wejdź w **Downloads** i w sekcji *SMPL for Python Users* pobierz **version 1.1.0 (female/male/neutral, 300 shape PCs)**, czyli `SMPL_python_v.1.1.0.zip`.
+
+**2. Instalacja demo**
+
+```bash
+cd 05-SMPL-Demo/vh-toolbox
+
+uv venv --python 3.11 .venv
+source .venv/bin/activate
+uv pip install -e .
+```
+
+Bez `uv`: `python3 -m venv .venv`, aktywacja jak wyżej, potem `pip install -e .`.
+
 ### Zadania domowe
 
 W jednym z zadań, będzie potrzebować dodatkowo tego pluginu do Blendera:

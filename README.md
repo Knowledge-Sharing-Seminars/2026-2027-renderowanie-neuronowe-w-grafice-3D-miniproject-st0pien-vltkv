@@ -98,7 +98,7 @@ Super omówienie tych zasad z przykładami znajdziecie tu:
 [https://youtu.be/uDqjIdI4bF4](https://youtu.be/uDqjIdI4bF4) [11]
 
 > Offtop: Jest duża szansa, że kojarzycie autora tego omówienia z tej ekstra animacji:
-> [https://youtu.be/uDqjIdI4bF4](https://youtu.be/uDqjIdI4bF4)
+> [https://youtu.be/B1J6Ou4q8vE](https://youtu.be/B1J6Ou4q8vE)
 
 Generalnie te zasady były raczej tworzone z myślą o 2D i od bardziej artystycznej strony, ale warto sobie z nich zdawać sprawę.
 

@@ -8,10 +8,10 @@
 <table>
 <tr>
 <td align="center" width="50%">
-<img src="PATH_TO_CHARACTER_1.gif" width="100%" alt="Character 1 animation"/>
+<img src="danc1.gif" width="100%" alt="Character 1 animation"/>
 </td>
 <td align="center" width="50%">
-<img src="PATH_TO_CHARACTER_2.gif" width="100%" alt="Character 2 animation"/>
+<img src="danc2.gif" width="100%" alt="Character 2 animation"/>
 </td>
 </tr>
 </table>

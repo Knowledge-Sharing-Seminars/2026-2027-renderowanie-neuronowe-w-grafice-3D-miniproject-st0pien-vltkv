@@ -1,10 +1,11 @@
 # SMPL w Blenderze: pose correctives [ZADANIE DOMOWE]
 
-W tej części porównacie, jak wygląda ciało SMPL-X w pozie z pose correctives i bez nich, na dwóch różnych sylwetkach. Do zadania potrzebujecie dodatku do Blendera, który tworzy z modelu SMPL-X zrigowaną postać.
+W tej części porównacie, jak wygląda ciało SMPL-X [3] w pozie z pose correctives i bez nich, na dwóch różnych sylwetkach. Do zadania potrzebujecie dodatku do Blendera [7], który tworzy z modelu SMPL-X [3] zrigowaną postać.
 
 ## Zawartość sekcji
 
 - `Overview.md`: treść zadania i instalacja dodatku w Blenderze.
+- `summary.png`: Krótkie podsumowanie sekcji.
 
 ## Instalacja dodatku
 

@@ -1,71 +1,89 @@
-# miniproject - czego dotyczy lista 
 
-Celem dzisiejszych zajęć jest ... np poznanie XYZ modelu, zrozumienie ....
-Opis powinne być wyczerpujący (coś ala abstrakt).
+<div align="center">
 
-Repozytorium zawiera pliki:
-- plik1.ipynb -- opis modelu XYZ, dwa zadania dotyczące... (jakie/na jakich zbiorach)...
-- plik2.ipynb -- opis modelu MNZ, jedno zadanie dotyczące... (jakie/na jakich zbiorach)...
-- plik_pomocniczy.py -- funkcje pomocnocze, 
-- requirements.txt -- zestaw potrzebnych bibliotek do uruchomienia kodu.
+# Animacje Meshy, Szkielety i SMPL
 
-Jeśli `miniprojekt` wymaga dodatkowych plików/repozytrów, które nie są zawarte w repozytorium należy je wyraźnie wyróżnić. Proszę w takim wypadku odpowiednio oznaczyć używany kod (poprzez zrobienie forka i umieszenie linku do niego; linku do odpiweniego commitu/wersji, wraz z datą). 
+### Animation · Rigging · Skinning · UniRig · SMPL
 
-Ponieważ w tym roku zwracamy uwagę też na narzędzia, programy etc to tu można też napisać, że będzie używany taki i taki program o takiej i takiej wersji, np: "Blender 5.2".
+<table>
+<tr>
+<td align="center" width="50%">
+<img src="PATH_TO_CHARACTER_1.gif" width="100%" alt="Character 1 animation"/>
+</td>
+<td align="center" width="50%">
+<img src="PATH_TO_CHARACTER_2.gif" width="100%" alt="Character 2 animation"/>
+</td>
+</tr>
+</table>
 
-Jeśli będą dodane filmy, to warto je tu opisać. Np. "przed rozpoczęciem pracy oglądnij film film_pomocniczy.mp4".
+<br/>
 
-Przykłady dobrych README: https://github.com/matiassingers/awesome-readme, ewentualnie dla 3D: https://github.com/TencentARC/Pixal3D, 
+Jakub Stępień &nbsp; ◆ &nbsp; Alicja Wojciechowska &nbsp;
 
-[Ważne] Miniprojekty powinny być dla wszystkich pewnego rodzaju "instrukcją", dlatego wymagam, aby kroki, które będą prezentowane były jak najdokładniejsze. Jeśli będzie część interaktywna -- to proszę o dodanie końcowego rezulatu jak powinno to wyglądać
+---
 
-## Table of Contents
-- wymienic
-- wymienic 
-- wymienic
 
-## Konfiguracja środowiska
+</div>
 
-Proszę o szczegółowy opis, jak powinno zostać skonfigurowane środowisko. Dla chętnych - można używać Dockera (nie jest to wymagane). Kod musi być reproduktywny. Należy zaznaczyć jaka wersja Pythona jest używana. Wszystkie wymagane paczki muszą mieć zaznaczoną wersję.
 
-Przykład:
 
-W trakcie tych ćwiczeń będziemy korzystać z notatników Jupyter Notebook. Aby przygotować środowisko, należy zainstalować niezbędne biblioteki z pliku `requirements.txt`. Zaleca się przygotowanie wcześniej wirtualnego środowiska:
+# Animacje Meshy, Szkielety i SMPL
 
-Stwórz środowisko za pomocą `venv`:
-```bash
-$ python3.9 -m venv .venv
-```
-lub z użyciem `conda`:
-```bash
-$ conda create -n .venv python=3.9.9
-```
+Celem dzisiejszych zajęć jest poznanie podstawowych metod animacji obiektów i postaci trójwymiarowych. Omówimy proste techniki animacji mesha, pozwalające na bezpośrednią modyfikację parametrów modelu w czasie, a następnie przyjrzymy się animacjom szkieletowym, w których ruch obiektu jest kontrolowany za pomocą struktury kości i powiązanych z nią wierzchołków siatki. Poznamy zasady tworzenia obu rodzajów animacji w programie Blender, w tym przygotowania modeli, budowania szkieletów (rigging), definiowania klatek kluczowych oraz edycji ruchu. Opowiemy trochę o współczesnych narzędziach i technikach wykorzystywanych we współczesnej animacji, takich jak UniRig, Mixamo, motion capture oraz retargeting, które umożliwiają automatyzację procesu tworzenia i przenoszenia animacji pomiędzy różnymi modelami. Na koniec przyjrzymy się modelowi SMPL, stanowiącemu parametryczną reprezentację ludzkiego ciała, która pozwala na generowanie i animowanie realistycznych postaci 3D na podstawie parametrów opisujących kształt ciała i jego pozę.
 
-zainstaluj niezbędne biblioteki:
-```bash
-$ source .venv/bin/activate
-$ pip install -r requirements.txt
-```
+## Struktura Repozytorium
 
-## Quickstart (jeśli aplikowalne)
-Co zrobić jeśli chcę "dostać" tylko najważniejsze
+Podzieliliśmy laby na poszczególne sekcje:
 
-## Zadania (jeśli aplikowalne)
-Tu może być opis zadań (krótki), albo nawiązanie czemu takie zadanie i gdzie się ono znajduję. Np: "Ponieważ w trakcie zajęć rozważaliśmy to i to, dobrym podsumowaniem wiedzy będzie zadanie dot. klasyfikacji tego i tego, zjadzie się ono w pliku takim i takim". Spodziewany efekt to taki i taki.
-Odnośnie zadań: proszę pamiętać by wybrać max 2 zadania obowiązkowe dla innych studentów
+1. Introduction
+2. Basic Animations
+3. Skeleton Animations
+4. Humanoid Animations
+5. SMPL Demo
+6. SMPL Homework
+
+Znajdziecie je w odpowiednich podfolderach, w każdym z nich znajdziecie plik `Overview.md`, który oprowadzi was po każdej sekcji, sugerujemy przechodzić po sekcjach zgodnie z numeracją.
+
+## Konfiguracja Środowiska
+
+### Laby
+
+W trakcie labów wystarczy wam zainstalowany Blender najlepiej w wersji **5.2** lub **5.3**, ale minimum **5.0**.
+
+Polecamy zabrać ze sobą myszkę ;).
+
+### Zadania domowe
+
+W jednym z zadań, będzie potrzebować dodatkowo tego pluginu do Blendera:
+
+[https://gitlab.tuebingen.mpg.de/jtesch/smplx_blender_addon](https://gitlab.tuebingen.mpg.de/jtesch/smplx_blender_addon).
+
+Dokładne instrukcję instalacji i konfiguracji będą w treści zadania.
+
+## Quickstart
+
+- W sekcji **03-Skeleton-Animations** zapoznaj się z treścią zadania w Overview.md, a następnie na podstawie tutorialu wykonaj je.
+- W sekcji **06-SMPL-Homework** [TODO]
+
+## Zadania
+
+- Zadanie w sekcji **02-Basic-Animations**: Podstawy animacji w blenderze. [Zadanie na zajęciach]
+- Zadanie w sekcji **03-Skeleton-Animations**: Zadanie domowe z riggingu i i prostej animacji ręki. [Zadanie obowiązkowe]
+- Zadanie w sekcji **05-SMPL-Demo**: Eksperymenty z prostym demo SMPL. [Zadanie na zajęciach]
+- Zadanie w sekcji **06-SMPL-Homework**: Zadanie domowe z SMPL w blenderze, porównanie zniekształceń z i bez pose correctives. [Zadanie obowiązkowe]
 
 ## Informacje dodatkowe
 
-Należy zapozać się z ....
+Jako odskocznia od bardziej technicznej strony animacji, dla zainteresowanych bardzo polecamy zapoznanie się z 12 zasadami animacji z _The Illusion of Life: Disney Animation_ (1981).
+
+Super omówienie tych zasad z przykładami znajdziecie tu:
+[https://youtu.be/uDqjIdI4bF4](https://youtu.be/uDqjIdI4bF4)
+
+> Offtop: Jest duża szansa, że kojarzycie autora tego omówienia z tej ekstra animacji:
+> [https://youtu.be/uDqjIdI4bF4](https://youtu.be/uDqjIdI4bF4)
+
+Generalnie te zasady były raczej tworzone z myślą o 2D i od bardziej artystycznej strony, ale warto sobie z nich zdawać sprawę.
 
 ## Źródła:
 
-Repozytorium zostało stworzone na podstawie:<br/> 
-[1] ... <br/>
-[2] ... (data) <br/>
-
-Warto zwrócić uwagę na:<br/>
-[3] ...<br/>
-[4] ...<br/>
-
-Jeśli używane są linki do stron interentowych proszę o dodanie w nawiasie daty dostepu. 
+> TODO

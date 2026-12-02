@@ -8,10 +8,10 @@
 <table>
 <tr>
 <td align="center" width="50%">
-<img src="danc1.gif" width="100%" alt="Character 1 animation"/>
+<img src="assets/danc1.gif" width="100%" alt="Character 1 animation"/>
 </td>
 <td align="center" width="50%">
-<img src="danc2.gif" width="100%" alt="Character 2 animation"/>
+<img src="assets/danc2.gif" width="100%" alt="Character 2 animation"/>
 </td>
 </tr>
 </table>
@@ -26,7 +26,7 @@ Jakub Stępień &nbsp; ◆ &nbsp; Alicja Wojciechowska &nbsp;
 </div>
 
 
-Celem dzisiejszych zajęć jest poznanie podstawowych metod animacji obiektów i postaci trójwymiarowych. Omówimy proste techniki animacji mesha, pozwalające na bezpośrednią modyfikację parametrów modelu w czasie, a następnie przyjrzymy się animacjom szkieletowym, w których ruch obiektu jest kontrolowany za pomocą struktury kości i powiązanych z nią wierzchołków siatki. Poznamy zasady tworzenia obu rodzajów animacji w programie Blender, w tym przygotowania modeli, budowania szkieletów (rigging), definiowania klatek kluczowych oraz edycji ruchu. Opowiemy trochę o współczesnych narzędziach i technikach wykorzystywanych we współczesnej animacji, takich jak UniRig [5], Mixamo [6], motion capture oraz retargeting, które umożliwiają automatyzację procesu tworzenia i przenoszenia animacji pomiędzy różnymi modelami. Na koniec przyjrzymy się modelowi SMPL, stanowiącemu parametryczną reprezentację ludzkiego ciała, która pozwala na generowanie i animowanie realistycznych postaci 3D na podstawie parametrów opisujących kształt ciała i jego pozę.
+Celem dzisiejszych zajęć jest poznanie podstawowych metod animacji obiektów i postaci trójwymiarowych. Omówimy proste techniki animacji mesha, pozwalające na bezpośrednią modyfikację parametrów modelu w czasie, a następnie przyjrzymy się animacjom szkieletowym, w których ruch obiektu jest kontrolowany za pomocą struktury kości i powiązanych z nią wierzchołków siatki. Poznamy zasady tworzenia obu rodzajów animacji w programie Blender, w tym przygotowania modeli, budowania szkieletów (rigging), definiowania klatek kluczowych oraz edycji ruchu. Opowiemy trochę o współczesnych narzędziach i technikach wykorzystywanych we współczesnej animacji, takich jak UniRig [5], Mixamo [6], motion capture oraz retargeting, które umożliwiają automatyzację procesu tworzenia i przenoszenia animacji pomiędzy różnymi modelami. Na koniec przyjrzymy się modelowi SMPL, stanowiącemu parametryczną reprezentację ludzkiego ciała, która pozwala na generowanie i animowanie realistycznych postaci 3D na podstawie parametrów opisujących kształt ciała i jego pozę [2].
 
 ## Struktura Repozytorium
 
